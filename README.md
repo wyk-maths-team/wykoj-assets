@@ -1,0 +1,1 @@
+# wykoj-assets
